@@ -1,1 +1,17 @@
-Welcome to the UnityGameTemplate wiki!
+Welcome to the Unity Game Template wiki!
+
+All info about repository can be found in [Readme.md](https://github.com/Team-on/UnityGameTemplate/blob/master/README.md)
+
+## Navigation
+### Working with repository
+ * [Adding new plugin](https://github.com/Team-on/UnityGameTemplate/wiki/Adding-new-plugin) - general guide to adding new plugins to template
+ * [Setting up checklist](https://github.com/Team-on/UnityGameTemplate/wiki/Setting-up-project-checklist-&-Before-build-checklist) - Step by step guide
+
+### Docs
+#### Editor windows
+ * [Builds window](https://github.com/Team-on/UnityGameTemplate/wiki/Build-manager) - how to use build window on steroids
+
+#### Game related part
+ * [All extensions methods list](https://github.com/Team-on/UnityGameTemplate/wiki/All-extensions-methods-list) - list with all extensions methods
+ * [Main menu](https://github.com/https://github.com/Team-on/UnityGameTemplate/wiki/Main-menu-template) - default main menu info & how to override it
+ * [Managers](https://github.com/Team-on/UnityGameTemplate/wiki/EventManager,-GameManager,-AudioManager) - about default singleton managers
