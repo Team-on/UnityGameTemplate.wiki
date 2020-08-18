@@ -9,6 +9,7 @@
 ## Setting up template for 3D games
  * Move to *Edit/Project settings/Editor* and set *Default Behavior Mode/Mode* to 3D
  * Move to *Edit/Project settings/Player* and set *Color Space* to Gamma. (In 3D it looks better)
+ * Move to *Assets/ScriptableObjects/Singletons/* and set *Is 3D Game* checkmark to true
 
 ## Setting up for your game:
  * Move to *Edit/Project settings/Player* and set *Company name*, *Product name* and *Icon*
@@ -25,7 +26,7 @@
  * Find *Viewport dimensions* and set *Width* to 960 and *Height* to 540
 
 ## On every launch:
- * Select all singletons in *ScriptableObjects/Singletons* and reimport them. Also you must reimport any other singleton derived from Singleton<>. (Probably it's some yaSingleton bug)
+ * Select all singletons in *Assets/ScriptableObjects/Singletons* and reimport them. Also you must reimport any other singleton derived from Singleton<>. (Probably it's some yaSingleton bug)
  
 ## Before build:
  * Move to *Window/Builds(ALT+B)* and increase *Version* and *Android bundle version*
