@@ -3,9 +3,6 @@
 * type in console `git lfs install`
 * It's all. .gitattributes already setup to move almost all files with 'big' extension to LFS
 
-## First launch(do it for every user, because it local changes)
- * Move to Edit/Preferences/Rainbow Folders and change *Folder Location* to *Assets/Thirdparty/RainbowFolders*
-
 ## Setting up template for 3D games
  * Move to *Edit/Project settings/Editor* and set *Default Behavior Mode/Mode* to 3D
  * Move to *Edit/Project settings/Player* and set *Color Space* to Gamma. (In 3D it looks better)
