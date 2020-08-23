@@ -1,4 +1,4 @@
- * Move it to Thirdparty folder and make sure that it works correctly
+ * Move it to Plugins folder and make sure that it works correctly
  * Create Assembly definition for all Editor folders
      * Mark that assembly definition as editor only
          * Create Assembly definition for root folder, if project don't compile. (Usually it don't)
