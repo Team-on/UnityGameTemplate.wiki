@@ -11,4 +11,4 @@
      * Windows/Custom - for any useful windows
      * Windows/Info - for any windows that only display some data
      * Windows/Profiling - for anything that using for profiling
-     * Or ad your own Windows/* and update this page
+     * Or add your own Windows/* and update this page
