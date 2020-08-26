@@ -17,3 +17,4 @@ All info about repository can be found in [Readme.md](https://github.com/Team-on
  * [Utils](https://github.com/Team-on/UnityGameTemplate/wiki/Utils) - bunch of useful scripts
  * [Main menu](https://github.com/https://github.com/Team-on/UnityGameTemplate/wiki/Main-menu-template) - default main menu info & how to override it
  * [Managers](https://github.com/Team-on/UnityGameTemplate/wiki/EventManager,-GameManager,-AudioManager) - about default singleton managers
+ * [Debug](https://github.com/Team-on/UnityGameTemplate/wiki/Debug) - about default debug staff
