@@ -1,23 +1,23 @@
-## Setting up git LFS
+## Setting up git LFS (not required but recommended)
 * Download https://git-lfs.github.com/
 * type in console `git lfs install`
 * It's all. .gitattributes already setup to move almost all files with 'big' extension to LFS
 
 ## Setting up template for 3D games
- * Move to *Edit/Project settings/Editor* and set *Default Behavior Mode/Mode* to 3D
- * Move to *Edit/Project settings/Player* and set *Color Space* to Gamma. (In 3D it looks better)
- * Move to *Assets/ScriptableObjects/Singletons/* and set *Is 3D Game* checkmark to true
+ * Navigate to *Edit/Project settings/Editor* and set *Default Behavior Mode/Mode* to 3D
+ * Navigate to *Edit/Project settings/Player* and set *Color Space* to Gamma. (In 3D it looks better)
+ * Navigate to *Assets/ScriptableObjects/Singletons/* and set *Is 3D Game* checkmark to true
 
 ## Setting up for your game:
- * Move to *Edit/Project settings/Player* and set *Company name*, *Product name* and *Icon*
- * Move to *Window/Builds(ALT+B)* and set up build sequence. Default already setup good, so you just need to add right *itch.io link*
- * Move to *Window/General/Services(CTRL+0)/Settings* and link project to your project. Enable *Analytics* and *Cloud Diagnostics*
+ * Navigate to *Edit/Project settings/Player* and set *Company name*, *Product name* and *Icon*
+ * Navigate to *Window/Builds(ALT+B)* and set up build sequence. Default already setup good, so you just need to add right *itch.io link*
+ * Navigate to *Window/General/Services(CTRL+0)/Settings* and link project to your project. Enable *Analytics* and *Cloud Diagnostics*
  * Copy [this](https://docs.google.com/spreadsheets/d/13YCRi6fHNaS_DRApBelilgdM6O833hLiCy68F47KWIU/edit#gid=296134756) translation sheet for polyglot localization and save it on your Google drive. Be sure to make it public
- * Move to *Window/Polyglot Localization/Configurate* and add your own *Docs Id* and *Sheet id*
+ * Navigate to *Window/Polyglot Localization/Configurate* and add your own *Docs Id* and *Sheet id*
  
 ## Setting up itch.io page:
- * Move to *Window/Builds(ALT+B)* and click *Build Local + Zip + itch.io*. Wait until all builds get pushed
- * Move to your itch.io page an checkmark all builds with appropriate labels
+ * Navigate to *Window/Builds(ALT+B)* and click *Build Local + Zip + itch.io*. Wait until all builds get pushed
+ * Navigate to your itch.io page an checkmark all builds with appropriate labels
  * Set up *Kind of project* as HTML
  * Find *Embed options* and select *Embed in page* *Manually set size*
  * Find *Viewport dimensions* and set *Width* to 960 and *Height* to 540
@@ -26,10 +26,7 @@
  * Select all singletons in *Assets/ScriptableObjects/Singletons* and reimport them. Also you must reimport any other singleton derived from Singleton<>. (Probably it's some yaSingleton bug)
  
 ## Before build:
- * Move to *Window/Builds(ALT+B)* and increase *Version* and *Android bundle version*
- * Move to *Window/Builds(ALT+B)/Changelog* and write little *Update name*
- * Move to *Window/Polyglot Localization/Configurate* and click *Download* button for both *Master* and *Custom* sheet
+ * Navigate to *Window/Builds(ALT+B)* and increase *Version* and *Android bundle version*
+ * Navigate to *Window/Builds(ALT+B)/Changelog* and write little *Update name*
+ * Navigate to *Window/Polyglot Localization/Configurate* and click *Download* button for both *Master* and *Custom* sheet
  * Use this checklist https://thegamedev.guru/unity-performance/checklist/
-
-## Warning:
- * By default, *Reload Domain* and *Reload Scene* Disabled, so you need to write code, where all static fields initialize not in static ctor.
