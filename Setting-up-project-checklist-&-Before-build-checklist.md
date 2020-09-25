@@ -1,4 +1,8 @@
-## Setting up git LFS (not required but recommended)
+## Setting up script template (not required, but recommended)
+* Move *UnityGameTemplate/81-C# Script-NewBehaviourScript.cs.txt* to *%EDITOR_PATH%\Editor\Data\Resources\ScriptTemplates\*
+* It replaces default script that created with *Create/C# script* menu. All required ```using``` included by default.
+
+## Setting up git LFS (not required, but recommended)
 * Download https://git-lfs.github.com/
 * type in console `git lfs install`
 * It's all. .gitattributes already setup to move almost all files with 'big' extension to LFS
