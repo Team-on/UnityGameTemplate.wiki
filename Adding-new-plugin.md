@@ -7,6 +7,7 @@
          * If it still not compile, add as references all other needed assemblies. (Can be figured out from using statements) 
 
 ## If plugin have custom editor window or any other [MenuItem].
+ * Move it to Plugins/Editor folder and make sure that it works correctly
  * Consider change MenuItem path to 
      * Windows/Custom - for any useful windows
      * Windows/Info - for any windows that only display some data
