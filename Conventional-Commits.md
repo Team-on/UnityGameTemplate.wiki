@@ -1,7 +1,11 @@
+It's not required, but you can use **Conventional Commits** for faster changelog creation.
+
 Read more here: https://www.conventionalcommits.org/en/v1.0.0/  
-Also you need to know about semver: https://semver.org/
+Also you should know about semver: https://semver.org/
 
 Your git history and [custom changelog](https://github.com/Team-on/UnityGameTemplate/wiki/Build-manager) can be used to create Changelog and ReadMe files for your game.
+
+----
 
 The commit message should be structured as follows:
 ```
@@ -26,6 +30,8 @@ fix: button onclick sounds
 ...
 ```
 
+---
+
 Recommended types(based on [Angular](https://github.com/angular/angular/blob/22b96b9/CONTRIBUTING.md#-commit-message-guidelines)): 
 | Type | Description | Changelog parsed? | Additional info |
 | --- | --- | --- | --- |
@@ -40,6 +46,8 @@ Recommended types(based on [Angular](https://github.com/angular/angular/blob/22b
 | style | Changes that do not affect the meaning of the code (white-space, formatting, missing semi-colons, etc) | No |
 | test | Adding missing tests or correcting existing tests | No |
 | chore | routine work | No |
+
+---
 
 Recommended optional scopes: 
 | Type | Description |
