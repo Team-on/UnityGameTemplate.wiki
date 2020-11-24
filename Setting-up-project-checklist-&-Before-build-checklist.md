@@ -25,9 +25,6 @@
  * Set up *Kind of project* as HTML
  * Find *Embed options* and select *Embed in page* *Manually set size*
  * Find *Viewport dimensions* and set *Width* to 960 and *Height* to 540
-
-## On every launch:
- * Select all singletons in *Assets/ScriptableObjects/Singletons* and reimport them. Also you must reimport any other singleton derived from Singleton<>. (Probably it's some yaSingleton bug)
  
 ## Before build:
  * Navigate to *Window/Builds(ALT+B)* and increase *Version* and *Android bundle version*
