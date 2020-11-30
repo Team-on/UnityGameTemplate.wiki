@@ -2,6 +2,7 @@ It's not required, but you can use **Conventional Commits** for faster changelog
 
 Read more here: https://www.conventionalcommits.org/en/v1.0.0/  
 Also you should know about semver: https://semver.org/
+Changelogs: https://keepachangelog.com/en/1.0.0/
 
 Your git history and [custom changelog](https://github.com/Team-on/UnityGameTemplate/wiki/Build-manager) can be used to create Changelog and ReadMe files for your game.
 
