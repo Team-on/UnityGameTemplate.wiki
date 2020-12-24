@@ -1,4 +1,4 @@
-* [Home](https://github.com/Team-on/UnityGameTemplate/wiki/home)
+* [Home](https://github.com/Team-on/UnityGameTemplate/wiki)
 
 # Working with repository
  * [!Warnings!](https://github.com/Team-on/UnityGameTemplate/wiki/!Warnings!)
