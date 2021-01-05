@@ -1,4 +1,3 @@
-## Used assets/tools:
 Some assets was reworked, see changelog in Assets\Plugins\CustomChanges.md. These are not all changes to assets, because sometimes I forgot to update this file.
 
 ### Editor windows:
