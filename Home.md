@@ -5,7 +5,7 @@ All info about repository can be found in [Readme.md](https://github.com/Team-on
 ## Navigation
 ### Get started
  * [!Warnings!](https://github.com/Team-on/UnityGameTemplate/wiki/!Warnings!) - things that you better to know before starting work with this template
-* [Used assets](https://github.com/Team-on/UnityGameTemplate/wiki/Used-assets) - all used assets and tools
+ * [Used assets](https://github.com/Team-on/UnityGameTemplate/wiki/Used-assets) - all used assets and tools
  * [Adding new plugin](https://github.com/Team-on/UnityGameTemplate/wiki/Adding-new-plugin) - general guide to adding new plugins to template
  * [Setting up checklist](https://github.com/Team-on/UnityGameTemplate/wiki/Setting-up-project-checklist-&-Before-build-checklist) - Step by step guide
 
