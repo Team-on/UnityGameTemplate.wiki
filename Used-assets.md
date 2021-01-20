@@ -90,3 +90,6 @@ Some assets was reworked, see changelog in Assets\Plugins\CustomChanges.md. Thes
  
 ### Music assets:
  * https://freesound.org/people/Andrewkn/sounds/530376/ - menu ambient
+
+### Other
+ * https://jannikboysen.itch.io/easy-releasy - itch.io page template
