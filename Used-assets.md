@@ -71,7 +71,11 @@ Some assets was reworked, see changelog in Assets\Plugins\CustomChanges.md. Thes
   * [Particle Effect For UGUI](https://github.com/mob-sakai/ParticleEffectForUGUI) - package manager
   * [Unity Forge Anim Callbacks](https://github.com/rfadeev/unity-forge-anim-callbacks) - package manager
   * [Auto attach component via attributes](https://github.com/Nrjwolf/unity-auto-attach-component-attributes) - package manager
-  
+
+### Texture assets:  
+ * https://kenney.nl/assets/prototype-textures - 3D placeholders
+ * https://kenney.nl/assets/pattern-pack - 2D placeholders
+
 ### UI assets:
   * https://assetstore.unity.com/packages/2d/gui/icons/simple-ui-elements-53276 - UI placeholders
   * https://www.iconfinder.com/icons/4373196/discord_logo_logos_icon - discord icon
