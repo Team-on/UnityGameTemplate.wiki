@@ -20,14 +20,21 @@
  * Navigate to *Window/Polyglot Localization/Configurate* and add your own *Docs Id* and *Sheet id*
  
 ## Setting up itch.io page:
- * Navigate to *Window/Builds(ALT+B)* and click *Build Local + Zip + itch.io*. Wait until all builds get pushed
+ * Navigate to *Window/Builds(ALT+B)* and write itch.io link
+ * Click *Build Release full*. Wait until all builds get pushed
  * Navigate to your itch.io page an checkmark all builds with appropriate labels
  * Set up *Kind of project* as HTML
  * Find *Embed options* and select *Embed in page* *Manually set size*
  * Find *Viewport dimensions* and set *Width* to 960 and *Height* to 540
+ * Changelog data will be used to create metadata for release
+
+## Setting up github releases:
+ * Navigate to *Window/Builds(ALT+B)* and write github data
+ * Click *Build Release full*. Wait until all builds get pushed
+ * Changelog data will be used to create metadata for release
  
 ## Before build:
  * Navigate to *Window/Builds(ALT+B)* and increase *Version* and *Android bundle version*
- * Navigate to *Window/Builds(ALT+B)/Changelog* and write little *Update name*
+ * Navigate to *Window/Builds(ALT+B)/Changelog* and write Update notes
  * Navigate to *Window/Polyglot Localization/Configurate* and click *Download* button for both *Master* and *Custom* sheet
- * Use this checklist https://thegamedev.guru/unity-performance/checklist/
+ * Use this checklist https://thegamedev.guru/unity-performance/checklist/ for better performance
