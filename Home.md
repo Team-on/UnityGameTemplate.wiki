@@ -8,6 +8,7 @@ All info about repository can be found in [Readme.md](https://github.com/Team-on
  * [Used assets](https://github.com/Team-on/UnityGameTemplate/wiki/Used-assets) - all used assets and tools
  * [Adding new plugin](https://github.com/Team-on/UnityGameTemplate/wiki/Adding-new-plugin) - general guide to adding new plugins to template
  * [Setting up checklist](https://github.com/Team-on/UnityGameTemplate/wiki/Setting-up-project-checklist-&-Before-build-checklist) - Step by step guide
+ * [Style Guide](https://github.com/Team-on/UnityGameTemplate/wiki/Style-Guide) - list of style guides. It's better to have one, if you work in team
 
 ### Docs
 #### Editor windows
