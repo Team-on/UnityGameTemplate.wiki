@@ -5,6 +5,7 @@
  * [Used assets](https://github.com/Team-on/UnityGameTemplate/wiki/Used-assets)
  * [Adding new plugin](https://github.com/Team-on/UnityGameTemplate/wiki/Adding-new-plugin) 
  * [Setting up checklist](https://github.com/Team-on/UnityGameTemplate/wiki/Setting-up-project-checklist-&-Before-build-checklist)
+ * [Style Guide](https://github.com/Team-on/UnityGameTemplate/wiki/Style-Guide)
 
 ### Editor windows
  * [Builds window](https://github.com/Team-on/UnityGameTemplate/wiki/Build-manager)
