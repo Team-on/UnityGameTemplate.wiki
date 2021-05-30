@@ -80,6 +80,7 @@ Some assets was reworked, see changelog in Assets\Plugins\CustomChanges.md. Thes
   * https://opengameart.org/content/free-keyboard-and-controllers-prompts-pack - input icons
   * https://discord.com/branding - discord icon
   * https://about.twitter.com/en/who-we-are/brand-toolkit - twitter icon
+  * https://itch.io/press-kit - itch.io icon
   
 ### Sound assets:
  * https://freesound.org/people/unfa/sounds/244266/ - button click 
