@@ -12,8 +12,9 @@
  * [Screen shooter](https://github.com/Team-on/UnityGameTemplate/wiki/Screen-Shooter)
 
 ### Functionality
- * [All extensions methods list](https://github.com/Team-on/UnityGameTemplate/wiki/All-extensions-methods-list) 
- * [Utils](https://github.com/Team-on/UnityGameTemplate/wiki/Utils)
- * [Main menu](https://github.com/https://github.com/Team-on/UnityGameTemplate/wiki/Main-menu-template)
- * [Managers](https://github.com/Team-on/UnityGameTemplate/wiki/EventManager,-GameManager,-AudioManager) 
+ * [Main menu](https://github.com/https://github.com/Team-on/UnityGameTemplate/wiki/Main-menu-template) 
+ * [Managers](https://github.com/Team-on/UnityGameTemplate/wiki/EventManager,-GameManager,-AudioManager)
  * [Debug](https://github.com/Team-on/UnityGameTemplate/wiki/Debug)
+ * [All extensions methods list](https://github.com/Team-on/UnityGameTemplate/wiki/All-extensions-methods-list)
+ * [Utils](https://github.com/Team-on/UnityGameTemplate/wiki/Utils)
+ * [Subsystems](https://github.com/Team-on/UnityGameTemplate/wiki/Utils)
