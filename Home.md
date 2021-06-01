@@ -2,7 +2,6 @@ Welcome to the Unity Game Template wiki!
 
 All info about repository can be found in [Readme.md](https://github.com/Team-on/UnityGameTemplate/blob/master/README.md)
 
-## Navigation
 ### Get started
  * [!Warnings!](https://github.com/Team-on/UnityGameTemplate/wiki/!Warnings!) - things that you better to know before starting work with this template
  * [Used assets](https://github.com/Team-on/UnityGameTemplate/wiki/Used-assets) - all used assets and tools
