@@ -22,4 +22,5 @@ Future plans and WIP can be found in [Projects tab](https://github.com/Team-on/U
  * [Debug](https://github.com/Team-on/UnityGameTemplate/wiki/Debug) - about default debug staff
  * [All extensions methods list](https://github.com/Team-on/UnityGameTemplate/wiki/All-extensions-methods-list) - list with all extensions methods
  * [Utils](https://github.com/Team-on/UnityGameTemplate/wiki/Utils) - bunch of useful scripts
+ * [Subsystems](https://github.com/Team-on/UnityGameTemplate/wiki/Utils) - well-integratedd things, like tooltips, cheats manager, etc
  
