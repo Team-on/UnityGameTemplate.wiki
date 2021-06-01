@@ -15,9 +15,10 @@ All info about repository can be found in [Readme.md](https://github.com/Team-on
  * [Builds window](https://github.com/Team-on/UnityGameTemplate/wiki/Build-manager) - how to use build window on steroids
  * [Screen shooter](https://github.com/Team-on/UnityGameTemplate/wiki/Screen-Shooter) - automated screenshot and video capture 
 
-#### Functionality
- * [All extensions methods list](https://github.com/Team-on/UnityGameTemplate/wiki/All-extensions-methods-list) - list with all extensions methods
- * [Utils](https://github.com/Team-on/UnityGameTemplate/wiki/Utils) - bunch of useful scripts
+#### Functionality 
  * [Main menu](https://github.com/https://github.com/Team-on/UnityGameTemplate/wiki/Main-menu-template) - default main menu info & how to override it
  * [Managers](https://github.com/Team-on/UnityGameTemplate/wiki/EventManager,-GameManager,-AudioManager) - about default singleton managers
  * [Debug](https://github.com/Team-on/UnityGameTemplate/wiki/Debug) - about default debug staff
+ * [All extensions methods list](https://github.com/Team-on/UnityGameTemplate/wiki/All-extensions-methods-list) - list with all extensions methods
+ * [Utils](https://github.com/Team-on/UnityGameTemplate/wiki/Utils) - bunch of useful scripts
+ 
