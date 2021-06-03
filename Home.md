@@ -17,10 +17,8 @@ Future plans and WIP can be found in [Projects tab](https://github.com/Team-on/U
  * [Screen shooter](https://github.com/Team-on/UnityGameTemplate/wiki/Screen-Shooter) - automated screenshot and video capture 
 
 #### Functionality 
- * [Main menu](https://github.com/https://github.com/Team-on/UnityGameTemplate/wiki/Main-menu-template) - default main menu info & how to override it
- * [Managers](https://github.com/Team-on/UnityGameTemplate/wiki/EventManager,-GameManager,-AudioManager) - about default singleton managers
- * [Debug](https://github.com/Team-on/UnityGameTemplate/wiki/Debug) - about default debug staff
  * [All extensions methods list](https://github.com/Team-on/UnityGameTemplate/wiki/All-extensions-methods-list) - list with all extensions methods
+ * [Managers](https://github.com/Team-on/UnityGameTemplate/wiki/EventManager,-GameManager,-AudioManager) - about default singleton managers
  * [Utils](https://github.com/Team-on/UnityGameTemplate/wiki/Utils) - bunch of useful scripts
- * [Subsystems](https://github.com/Team-on/UnityGameTemplate/wiki/Utils) - well-integratedd things, like tooltips, cheats manager, etc
+ * [Subsystems](https://github.com/Team-on/UnityGameTemplate/wiki/Utils) - well-integratedd things, like main menu, gamepad navigation, tooltips, cheats manager, etc
  
