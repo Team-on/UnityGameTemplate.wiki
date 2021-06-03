@@ -21,14 +21,15 @@ Future plans and WIP can be found in [Projects tab](https://github.com/Team-on/U
  * [Managers](https://github.com/Team-on/UnityGameTemplate/wiki/Managers) - about default singleton managers
  * [Utils](https://github.com/Team-on/UnityGameTemplate/wiki/Utils) - bunch of useful scripts
  * [Subsystems](https://github.com/Team-on/UnityGameTemplate/wiki/Utils) - well-integratedd things, like main menu, gamepad navigation, tooltips, cheats manager, etc. Possible separate projects, but I haven't time to move that, didn't polish them well or it just too small.
-   * []() - 
-   * []() - 
-   * []() - 
-   * []() - 
-   * []() - 
-   * []() - 
-   * []() - 
-   * []() - 
-   * []() - 
-   * []() - 
-   * []() - 
+   * [2D Pointing Arrows](https://github.com/Team-on/UnityGameTemplate/wiki/2D-Pointing-Arrows) - 
+   * [Cheats Handler](https://github.com/Team-on/UnityGameTemplate/wiki/Cheats-Handler) - 
+   * [Debug Canvas](https://github.com/Team-on/UnityGameTemplate/wiki/Debug-Canvas) - 
+   * [Events Callbacks](https://github.com/Team-on/UnityGameTemplate/wiki/Events-Callbacks) - 
+   * [Floating Text](https://github.com/Team-on/UnityGameTemplate/wiki/Floating-Text) - 
+   * [Help Texts](https://github.com/Team-on/UnityGameTemplate/wiki/Help-Texts) - 
+   * [Main Menu](https://github.com/Team-on/UnityGameTemplate/wiki/Main-Menu) - 
+   * [Mouse Tooltip](https://github.com/Team-on/UnityGameTemplate/wiki/Mouse-Tooltip) - 
+   * [Simple Battle System](https://github.com/Team-on/UnityGameTemplate/wiki/Simple-Battle-System) - 
+   * [Simple Resources](https://github.com/Team-on/UnityGameTemplate/wiki/Simple-Resources) - 
+   * [Simple Sprite Animators](https://github.com/Team-on/UnityGameTemplate/wiki/Simple-Sprite-Animators) - 
+   
