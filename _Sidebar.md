@@ -15,7 +15,7 @@
  * [All extensions methods list](https://github.com/Team-on/UnityGameTemplate/wiki/All-extensions-methods-list)
  * [Managers](https://github.com/Team-on/UnityGameTemplate/wiki/Managers)
  * [Utils](https://github.com/Team-on/UnityGameTemplate/wiki/Utils)
- * [Subsystems](https://github.com/Team-on/UnityGameTemplate/wiki/Utils)
+ * Subsystems
    * [2D Pointing Arrows](https://github.com/Team-on/UnityGameTemplate/wiki/2D-Pointing-Arrows)
    * [Cheats Handler](https://github.com/Team-on/UnityGameTemplate/wiki/Cheats-Handler)
    * [Debug Canvas](https://github.com/Team-on/UnityGameTemplate/wiki/Debug-Canvas)
