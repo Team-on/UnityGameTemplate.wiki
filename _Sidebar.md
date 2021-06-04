@@ -27,3 +27,4 @@
    * [Simple Battle System](https://github.com/Team-on/UnityGameTemplate/wiki/Simple-Battle-System)
    * [Simple Resources](https://github.com/Team-on/UnityGameTemplate/wiki/Simple-Resources)
    * [Simple Sprite Animators](https://github.com/Team-on/UnityGameTemplate/wiki/Simple-Sprite-Animators)
+   * [Game Settings Saving](https://github.com/Team-on/UnityGameTemplate/wiki/Game-Settings-Saving)
