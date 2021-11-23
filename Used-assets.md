@@ -47,6 +47,8 @@ Some assets was reworked, see changelog in Assets\Plugins\CustomChanges.md. Thes
   * [UIEffect](https://github.com/mob-sakai/UIEffect) - package manager
   * [unity ui extensions](https://github.com/JohannesDeml/unity-ui-extensions) - package manager
   * [UI Effect Snapshot](https://github.com/mob-sakai/UIEffectSnapshot) - package manager
+  * [Transition Manager](https://github.com/LightGive/TransitionManager)
+  * [Particle Effect For UGUI](https://github.com/mob-sakai/ParticleEffectForUGUI) - package manager
   
 ### Inspector attributes:
   * [Naughty Attributes](https://github.com/dbrizov/NaughtyAttributes/) - package manager
@@ -59,16 +61,15 @@ Some assets was reworked, see changelog in Assets\Plugins\CustomChanges.md. Thes
 ### WebGL:
   * [Better Minimal WebGL Template](https://seansleblanc.itch.io/better-minimal-webgl-template)
   
-### Other:
-  * [Array Prefs 2](http://wiki.unity3d.com/index.php/ArrayPrefs2)
+### Performance:
   * [Player Loop Interface](https://github.com/Baste-RainGames/PlayerLoopInterface) - package manager
-  * [Prefab Asset Utility](https://github.com/MileyHollenberg/PrefabAssetUtility) - package manager
+
+### Other:
+  * [Array Prefs 2](http://wiki.unity3d.com/index.php/ArrayPrefs2)  
   * [System Calc](https://github.com/LightGive/SystemCalc)
   * [yaSingleton](https://github.com/jedybg/yaSingleton)
   * [Rect Extensions](https://github.com/slavniyteo/rect-ex) - package manager
-  * [Transition Manager](https://github.com/LightGive/TransitionManager)
   * [Unity Constants Generator](https://github.com/nickgravelyn/UnityToolbag/blob/master/UnityConstants/Editor/UnityConstantsGenerator.cs)
-  * [Particle Effect For UGUI](https://github.com/mob-sakai/ParticleEffectForUGUI) - package manager
   * [Unity Forge Anim Callbacks](https://github.com/rfadeev/unity-forge-anim-callbacks) - package manager
 
 ### Texture assets:  
