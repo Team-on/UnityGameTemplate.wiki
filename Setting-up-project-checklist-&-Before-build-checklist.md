@@ -10,7 +10,7 @@
 ## Setting up template for 3D games
  * Navigate to *Edit/Project settings/Editor* and set *Default Behavior Mode/Mode* to 3D
  * Navigate to *Edit/Project settings/Player* and set *Color Space* to Gamma. (In 3D it looks better)
- * Navigate to *Assets/ScriptableObjects/Singletons/* and set *Is 3D Game* checkmark to true
+ * Navigate to *Assets/ScriptableObjects/Singletons/AudioManager* and set *Is 3D Game* checkmark to true
 
 ## Setting up for your game:
  * Navigate to *Edit/Project settings/Player* and set *Company name*, *Product name* and *Icon*
